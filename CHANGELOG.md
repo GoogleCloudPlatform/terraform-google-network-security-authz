@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.7.0](https://github.com/GoogleCloudPlatform/terraform-google-network-security-authz/compare/v0.6.2...v0.7.0) (2026-12-10)
+
+
+### Features
+
+* **deps:** Update Terraform Google Provider to v8 ([0140c38](https://github.com/GoogleCloudPlatform/terraform-google-network-security-authz/commit/0140c388c8e1d5e6770e8ff9a0c00de95f690d13))
+* **deps:** Update Terraform Google Provider to v8 ([2b91e6d](https://github.com/GoogleCloudPlatform/terraform-google-network-security-authz/commit/2b91e6da04044a2d7056ae8f81bce4f5a464d7ee))
+
+
+### Bug Fixes
+
+* populate null defaultValue in authz-extension blueprint metadata ([4d57dc9](https://github.com/GoogleCloudPlatform/terraform-google-network-security-authz/commit/4d57dc984ee7e67f5d1d577c72ceb4baa9160050))
+* populate null defaultValue in authz-extension blueprint metadata ([f552332](https://github.com/GoogleCloudPlatform/terraform-google-network-security-authz/commit/f552332d63417455fa869b703b5668a599a9374b))
+* populate null defaultValue in authz-policy blueprint metadata ([8575cb3](https://github.com/GoogleCloudPlatform/terraform-google-network-security-authz/commit/8575cb36eb06b1bcd41df0777b636ee439f9c8a2))
+* populate null defaultValue in authz-policy blueprint metadata ([26651bd](https://github.com/GoogleCloudPlatform/terraform-google-network-security-authz/commit/26651bdfd5661738213d7db4d56e8e9ef01997d6))
+
 ## [0.6.2](https://github.com/GoogleCloudPlatform/terraform-google-network-security-authz/compare/v0.6.1...v0.6.2) (2026-06-10)
 
 
